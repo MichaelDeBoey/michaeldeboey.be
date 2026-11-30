@@ -16,7 +16,9 @@
   "scripts": {
     "build": "npm-run-all --parallel build:**",
     "build:css": "npm run generate:css -- --minify",
-    "generate:css": "npx @tailwindcss/cli -i ./tailwind.css -o ./style.css",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "generate:css": "tailwindcss -i ./tailwind.css -o ./style.css",
     "start": "npm-run-all --parallel start:**",
     "start:app": "serve",
     "start:css": "npm run generate:css -- --watch"
